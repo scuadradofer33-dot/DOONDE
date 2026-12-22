@@ -1,0 +1,25 @@
+DOONDE: publicar gratis desde el iPhone (GitHub Pages)
+
+1. En la app Archivos, toca el ZIP para descomprimirlo.
+2. En Safari, entra en github.com y crea una cuenta gratuita.
+3. Crea un repositorio público llamado "doonde" (New repository).
+4. En el repositorio: "uploading an existing file" (o Add file > Upload files).
+   Selecciona TODOS los archivos de la carpeta y pulsa "Commit changes".
+5. Settings > Pages > Source: Deploy from a branch > main, / (root) > Save.
+6. Espera unos minutos. Tu dirección: https://TU-USUARIO.github.io/doonde/
+
+INSTALAR
+Abre esa dirección en Safari > Compartir > Añadir a pantalla de inicio.
+Ábrela desde el icono con internet la primera vez y espera unos segundos.
+Después funciona sin conexión.
+
+TUS DATOS
+- Se guardan solo en tu iPhone (el repositorio público contiene la app, no tus datos).
+- Añade tus viajes desde el icono instalado, no desde Safari: el almacenamiento puede ser distinto.
+- Exporta copias con frecuencia (Ajustes). Si borras la app o los datos, se pierden.
+
+ACTUALIZAR
+Sube los archivos nuevos y cambia 'doonde-1' por 'doonde-2' en sw.js.
+
+Datos geográficos: Natural Earth (world-atlas), world-countries (ODbL)
+y GeoNames (all-the-cities, CC BY).
