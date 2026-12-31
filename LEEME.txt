@@ -19,7 +19,7 @@ TUS DATOS
 - Exporta copias con frecuencia (Ajustes). Si borras la app o los datos, se pierden.
 
 ACTUALIZAR
-Sube los archivos nuevos y cambia 'doonde-1' por 'doonde-2' en sw.js.
+Sube los archivos nuevos y cambia el número de versión en sw.js.
 
 Datos geográficos: Natural Earth (world-atlas), world-countries (ODbL)
 y GeoNames (all-the-cities, CC BY).
